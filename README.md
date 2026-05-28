@@ -81,17 +81,6 @@ A post is **hot** when it receives **X or more reports within Y minutes**. The b
 
 ---
 
-## Hackathon demo script (60s)
-
-1. Create board (one click).
-2. Add two posts to the board from the mod menu.
-3. Update handoff note.
-4. Show Risk summary on a post (or explain velocity settings).
-5. Resolve one watch → refresh board.
-6. Mention export for wiki backup.
-
----
-
 ## Project structure
 
 ```
@@ -109,4 +98,4 @@ src/
 
 ## License
 
-MIT — hackathon submission.
+MIT. See `LICENSE`.
